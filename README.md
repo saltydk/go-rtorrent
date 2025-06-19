@@ -20,9 +20,9 @@ Fork of [github.com/mrobinsn/go-rtorrent](github.com/mrobinsn/go-rtorrent).
 - Delete a torrent (including files)
 
 ## Installation
-To install the package, run `go get github.com/autobrr/go-rtorrent`
+To install the package, run `go get github.com/saltydk/go-rtorrent`
 
-To use it in application, import `"github.com/autobrr/go-rtorrent"`
+To use it in application, import `"github.com/saltydk/go-rtorrent"`
 
 ## Library Usage
 
